@@ -1,1 +1,2 @@
 # Articles
+Automation Generate Articles
